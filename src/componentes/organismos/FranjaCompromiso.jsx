@@ -15,7 +15,7 @@ export function FranjaCompromiso() {
         </EtiquetaSeccion>
 
         <p className="franja-compromiso__texto">
-          Tu próximo hogar, mi compromiso.
+          Tu próxima propiedad, con mi respaldo.
         </p>
 
         <p className="franja-compromiso__nota">

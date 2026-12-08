@@ -15,28 +15,28 @@ const servicios = [
     icono: "casa",
     titulo: "Venta",
     descripcion:
-      "Publico, difundo y filtro interesados para que vendas con orden y sin perder tiempo.",
+      "Análisis de mercado, evaluación comercial, estrategias de difusión y posicionamiento, coordinación de visitas, negociación y acompañamiento durante el proceso de compraventa.",
   },
   {
     numero: "02",
     icono: "llave",
     titulo: "Arriendo",
     descripcion:
-      "Busco arrendatarios, coordino visitas y dejo el contrato claro desde el inicio.",
+      "Difusión de propiedades, búsqueda y evaluación de potenciales arrendatarios, revisión de antecedentes, coordinación de visitas, gestión contractual y entrega de la propiedad.",
   },
   {
     numero: "03",
     icono: "manos",
     titulo: "Asesoría",
     descripcion:
-      "Reviso tu caso, el valor de la propiedad y los pasos legales antes de decidir.",
+      "Evaluación comercial, análisis de mercado, orientación documental y apoyo en la toma de decisiones, considerando las necesidades particulares de cada cliente.",
   },
   {
     numero: "04",
     icono: "pin",
     titulo: "Acompañamiento",
     descripcion:
-      "Te acompaño en cada paso: visitas, negociación, documentos y entrega de llaves.",
+      "Atención cercana, comunicación permanente, seguimiento de cada gestión y orientación durante las distintas etapas del proceso inmobiliario.",
   },
 ];
 
@@ -56,8 +56,8 @@ export function Servicios() {
             </h2>
           </div>
           <p className="texto-intro">
-            Desde la primera visita hasta la firma, cada etapa tiene un
-            responsable: yo. Sin intermediarios ni letra chica.
+            Trato directo, comunicación transparente y 
+            acompañamiento personalizado durante cada etapa del proceso inmobiliario.
           </p>
         </div>
 
@@ -76,6 +76,10 @@ export function Servicios() {
             />
           ))}
         </ul>
+        <p className="texto-intro">
+            Más que publicar propiedades, trabajo para generar oportunidades, buscar soluciones y 
+            cuidar los intereses de quienes confían en mi gestión.
+        </p>
       </div>
     </section>
   );

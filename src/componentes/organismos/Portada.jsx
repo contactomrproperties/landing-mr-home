@@ -31,14 +31,13 @@ export function Portada() {
           </EtiquetaSeccion>
 
           <h1 className="portada__titulo" id="titulo-portada">
-            Tu próximo hogar,
-            <span className="portada__titulo-acento">mi compromiso.</span>
+            ¿Tienes una propiedad?,
+            <span className="portada__titulo-acento">Conversemos.</span>
           </h1>
 
           <p className="portada__bajada">
-            Te acompaño a arrendar, comprar o vender una propiedad en Santiago,
-            con información clara, visitas coordinadas y acompañamiento hasta la
-            entrega de llaves.
+            Si estás pensando en vender o arrendar, cuéntame qué necesitas. 
+            Revisemos tu caso y veamos qué alternativas tienes.
           </p>
 
           <div className="portada__acciones">
@@ -54,13 +53,14 @@ export function Portada() {
             </Boton>
           </div>
 
-          <div className="portada__datos">
+          
+            {/*<div className="portada__datos">
             <p className="portada__dato">
               <span className="portada__dato-numero">{cantidad}</span>
               <span>propiedades disponibles</span>
             </p>
             <p className="portada__dato">{comunas}</p>
-          </div>
+          </div>*/}
         </div>
 
         <div className="portada__visual">

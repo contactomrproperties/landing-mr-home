@@ -4,23 +4,23 @@
 // "Propiedades". Para agregar una propiedad, copia un objeto
 // completo y cámbiale los datos.
 //
-// ⚠️ DATOS: los del departamento de Independencia están
+// DATOS: los del departamento de Independencia están
 // confirmados. Los de la casa en San Joaquín siguen siendo
 // referenciales: revísalos antes de publicar.
 //
-// 💰 PRECIOS: cada propiedad usa la lista "precios". Puede tener
+// PRECIOS: cada propiedad usa la lista "precios". Puede tener
 // una sola entrada (ej. solo venta) o varias (ej. arriendo y venta).
 // "notaPrecio" es el texto pequeño bajo los precios (opcional).
 //
-// 🛏️ CARACTERÍSTICAS: "caracteristicas" son las etiquetas que
+// CARACTERÍSTICAS: "caracteristicas" son las etiquetas que
 // aparecen bajo los datos (cocina integrada, estacionamiento, etc.).
 // Si no quieres mostrarlas, deja la lista vacía: [].
 //
-// 📐 SUPERFICIE: usa "superficie: 52" para un solo dato (se muestra
+// SUPERFICIE: usa "superficie: 52" para un solo dato (se muestra
 // como "52 m²"). Si necesitas varios (casa y terreno), usa
 // "superficies: ["Casa 52 m²", "Terreno 97 m²"]".
 //
-// 📷 FOTOS: los archivos van en public/fotos/<carpeta>/ y aquí se
+// FOTOS: los archivos van en public/fotos/<carpeta>/ y aquí se
 // referencian como "fotos/<carpeta>/01.jpg" (sin barra inicial).
 // La tarjeta usa "portada" y el carrusel muestra todas las "fotos".
 // ============================================================
@@ -28,12 +28,12 @@
 export const propiedades = [
   {
     id: "departamento-independencia",
-    operacion: "Arriendo y venta", // 👉 "Arriendo", "Venta" o "Arriendo y venta"
+    operacion: "Arriendo y venta", // "Arriendo", "Venta" o "Arriendo y venta"
     tipo: "Departamento",
     comuna: "Independencia",
     titulo: "Departamento en Independencia",
     descripcion:
-      "Departamento de un dormitorio en Independencia, cercano a Metro Plaza Chacabuco, disponible para arriendo o venta. Coordinemos una visita para conocerlo.",
+      "Departamento con excelente conectividad, cercano a Metro Plaza Chacabuco y Estadio Santa Laura. Cuenta con vista despejada hacia el poniente y estacionamiento incluido, atributos que lo convierten en una interesante alternativa habitacional o de inversión.",
     precios: [
       { etiqueta: "Arriendo", valor: "$280.000", detalle: "/ mes" },
       { etiqueta: "Venta", valor: "UF 1.500", detalle: "" },
@@ -71,7 +71,7 @@ export const propiedades = [
     comuna: "San Joaquín",
     titulo: "Casa en San Joaquín",
     descripcion:
-      "Venta en San Joaquín. Poblacion El Pinar, barrio tranquilo, pasaje cerrado. Escríbeme para conocer la propiedad y coordinar una visita.",
+      "Casa ubicada en población El Pinar, en un sector residencial y pasaje cerrado. Cuenta con 97 m² de terreno, patio y espacios que ofrecen posibilidades de renovación y personalización. Una alternativa para quienes buscan establecerse en un barrio consolidado de Santiago.",
     precios: [
       { etiqueta: "Venta", valor: "$95.000.000", detalle: "" },
     ],

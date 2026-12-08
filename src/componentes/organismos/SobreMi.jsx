@@ -50,12 +50,25 @@ export function SobreMi() {
 
           <div className="sobre-mi__parrafos">
             <p>
-              M.R Properties nace para hacer el proceso más simple: menos
-              intermediarios, más conversación directa y decisiones informadas.
+              Soy Marlene Rosales, fundadora de M.R PROPERTIES.
             </p>
             <p>
-              Trabajo en Santiago acompañando a quienes arriendan, compran o
-              venden, con la misma dedicación en cada etapa.
+              Mi propósito es ofrecer un corretaje inmobiliario cercano, 
+              responsable y transparente, entendiendo que detrás de cada decisión existen personas, 
+              esfuerzos y proyectos de vida.
+            </p>
+            <p>
+              Mi trabajo no consiste únicamente en publicar propiedades. 
+              Analizo el mercado, desarrollo estrategias comerciales, busco soluciones
+              y acompaño a mis clientes durante cada etapa del proceso.
+            </p>
+            <p>
+              Creo en la honestidad, la perseverancia y el valor de las relaciones humanas.
+              Mi objetivo es que cada persona que confíe en M.R PROPERTIES pueda tomar decisiones con información, seguridad y tranquilidad.
+            </p>
+            <p>
+              Marlene Rosales
+              Fundadora de M.R PROPERTIES.
             </p>
           </div>
 
