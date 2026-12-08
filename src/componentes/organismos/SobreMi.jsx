@@ -23,7 +23,7 @@ export function SobreMi() {
         <div className="sobre-mi__visual">
           <div className="sobre-mi__foto">
             <img
-              src="fotos/sobre-mi.jpg"
+              src="fotos/sobre-mi.webp"
               alt="Retrato de la corredora de propiedades de M.R Properties"
               width="1200"
               height="1500"
